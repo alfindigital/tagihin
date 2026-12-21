@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Tanpa skrip luar, tanpa permintaan keluar. CSP ini juga berlaku saat dibuka lewat file://. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Tagihin - Pembuat Faktur untuk Freelancer dan Usaha Kecil</title>
+<meta name="description" content="Buat faktur rapi, cetak jadi PDF, kirim lewat WhatsApp, dan pantau yang belum bayar. Jalan di browser, data tetap di perangkatmu.">
+<meta name="theme-color" content="#1f5b46">
+<meta name="color-scheme" content="light">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tagihin">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip no-print" href="#main">Lewati ke isi</a>
+
+<header class="top no-print">
+  <a class="brand" href="#/" aria-label="Tagihin, ke daftar tagihan">Tagihin</a>
+  <nav class="tabs" id="tabs" aria-label="Menu utama">
+    <a href="#/" data-tab="tagihan">Tagihan</a>
+    <a href="#/tempo" data-tab="tempo">Jatuh tempo<span class="count" id="lateCount" hidden></span></a>
+    <a href="#/klien" data-tab="klien">Klien</a>
+    <a href="#/usaha" data-tab="usaha">Usaha &amp; data</a>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1"><p class="loading">Memuat data...</p></main>
+
+<dialog id="dlg" class="no-print"></dialog>
+<div id="toast" class="toast no-print" role="status" aria-live="polite"></div>
+<noscript><p class="noscript">Tagihin butuh JavaScript aktif di browser untuk jalan.</p></noscript>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "tagihin",
+  "version": "1.0.0",
+  "description": "Pembuat faktur untuk freelancer dan usaha jasa kecil. Jalan di browser, data tetap di perangkatmu.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "node tools/serve.js",
+    "icons": "node tools/make-icons.js"
+  }
+}
