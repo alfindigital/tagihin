@@ -2,7 +2,7 @@
 
 Pembuat faktur untuk freelancer dan usaha jasa kecil di Indonesia. Buat faktur rapi, simpan sebagai PDF, kirim lewat WhatsApp, dan lihat siapa yang belum bayar. Semua jalan di browser, tanpa akun.
 
-**Coba langsung:** https://tagihin.pages.dev
+**Coba langsung:** https://tagihin-e0d.pages.dev
 
 ## Yang bisa dilakukan
 
