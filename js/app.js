@@ -140,6 +140,7 @@ function route() {
     default: viewNotFound();
   }
   updateLateCount();
+  document.getElementById('terang').hidden = name !== '' || state.invoices.length > 0;
   window.scrollTo(0, 0);
   main.focus({ preventScroll: true });
 }
@@ -728,5 +729,5 @@ window.addEventListener('storage', (e) => {
 route();
 try { navigator.storage?.persist?.(); } catch { /* abaikan */ }
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-  navigator.serviceWorker.register('sw.js').catch(() => { /* offline-first itu bonus, bukan syarat */ });
+  navigator.serviceWorker.register('/sw.js').catch(() => { /* offline-first itu bonus, bukan syarat */ });
 }

@@ -1,0 +1,15 @@
+---
+// Kepala halaman. awal="/" di halaman panduan, kosong di halaman depan.
+const { awal = '' } = Astro.props;
+---
+<a class="skip no-print" href="#main">Lewati ke isi</a>
+
+<header class="top no-print">
+  <a class="brand" href={awal || '#/'} aria-label="Tagihin, ke daftar tagihan">Tagihin</a>
+  <nav class="tabs" id="tabs" aria-label="Menu utama">
+    <a href={awal || '#/'} data-tab="tagihan">Tagihan</a>
+    <a href={`${awal}#/tempo`} data-tab="tempo">Jatuh tempo<span class="count" id="lateCount" hidden></span></a>
+    <a href={`${awal}#/klien`} data-tab="klien">Klien</a>
+    <a href={`${awal}#/usaha`} data-tab="usaha">Usaha &amp; data</a>
+  </nav>
+</header>

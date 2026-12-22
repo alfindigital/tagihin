@@ -1,0 +1,18 @@
+---
+// Halaman depan: aplikasinya sendiri, lalu penjelasan. js/app.js mengisi ulang <main> dengan isi yang sama.
+import Dasar from '../layouts/Dasar.astro';
+import Kepala from '../components/Kepala.astro';
+import Beranda from '../components/Beranda.astro';
+import { BERANDA } from '../data/halaman.mjs';
+import { skemaBeranda } from '../data/skema.mjs';
+import { modulAplikasi } from '../data/modul.mjs';
+---
+<Dasar judul={BERANDA.judul} deskripsi={BERANDA.deskripsi} jalur="/" ld={skemaBeranda()} aplikasi={modulAplikasi()}>
+  <Kepala />
+  <main id="main" tabindex="-1"><div class="pagehead"><h1>Tagihan</h1></div><p class="loading">Memuat data...</p></main>
+  <noscript><p class="noscript">Tagihin butuh JavaScript aktif di browser.</p></noscript>
+  <Beranda />
+  <dialog id="dlg" class="no-print"></dialog>
+  <div id="toast" class="toast no-print" role="status" aria-live="polite"></div>
+  <script is:inline type="module" src="/js/app.js"></script>
+</Dasar>
