@@ -719,6 +719,7 @@ document.addEventListener('input', (e) => {
   if (e.target.id === 'q') { query = e.target.value; renderRows(today()); }
 });
 
+document.getElementById('skip').addEventListener('click', (e) => { e.preventDefault(); main.focus(); });
 window.addEventListener('hashchange', route);
 window.addEventListener('storage', (e) => {
   if (e.key === KEY && !$('#dlg').open && !$('#f')) { state = load(); route(); }

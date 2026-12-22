@@ -2,7 +2,7 @@
 // Kepala halaman. awal="/" di halaman panduan, kosong di halaman depan.
 const { awal = '' } = Astro.props;
 ---
-<a class="skip no-print" href="#main">Lewati ke isi</a>
+<a class="skip no-print" href="#main" id="skip">Lewati ke isi</a>
 
 <header class="top no-print">
   <a class="brand" href={awal || '#/'} aria-label="Tagihin, ke daftar tagihan">Tagihin</a>

@@ -1,6 +1,6 @@
 // Service worker: simpan berkas aplikasi supaya bisa dibuka tanpa internet.
 // Naikkan VERSI setiap kali berkas aplikasi atau daftar halaman berubah.
-const VERSI = 'tagihin-v2';
+const VERSI = 'tagihin-v3';
 const BERKAS = [
   '/', '/contoh-invoice-jasa/', '/pesan-tagihan-whatsapp/',
   '/manifest.webmanifest', '/css/style.css', '/js/app.js', '/js/lib.js',
